@@ -1,21 +1,7 @@
-<div align='left'>
-
-```bash
-user@github:~$ whoami
-raja$i // radnyx
-
-user@github:~$ whatis
-cybersec // full stack // linux
-
-user@github:~$ cat stack.txt
-> Tech Stack: Python, C++, Java, JavaScript, SQL, React, TypeScript, TailwindCSS, HTML, CSS, Golang
-> Tools: AWS, VSCode, Git, Docker
-
-```
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=radnyxx&color=b44fff&style=for-the-badge&label=NEURAL+LINKS)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=b44fff&height=60&section=footer" width="100%"/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./output-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="./output-light.gif">
+    <img alt="radnyxx terminal profile animation" src="./output-dark.gif">
+  </picture>
+</p>
